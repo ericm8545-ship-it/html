@@ -43,7 +43,7 @@ header h2 {
   margin-top: 0.35rem;
 }
 
-/* Navigation bar layout */
+/* Navigation */
 nav {
   background-color: #37461fd0;
   padding: 10px 0;
@@ -363,20 +363,7 @@ section {
   }
 }
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-.homepage-intro {
-  padding: 30px 10px;
-}
-
-
-=======
->>>>>>> 088c39f977b5e1ee5e4df7bf341974209c4c61a0
->>>>>>> 7b3f8e6cb32201241a27884732035106cab22fef
-/* =========================================
-   ABOUT US PAGE STYLES (files/pages/about.html)
-   ========================================= */
+/* About Page Styles */
 .band-white {
   background-color: #ffffff;
   padding: 4rem 1.5rem;
