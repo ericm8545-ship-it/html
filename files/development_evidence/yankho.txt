@@ -1,0 +1,24 @@
+Development Evidence Log – Yankho Salimu 
+
+project: URBAN PAWS Website (Contant us page)
+
+
+1.	Contant us page Layout (contact.html):
+	-I created the contact us page (contant.html) with a shared navigation bar, header, main sections and footer that matched the rest of the website
+    -Built alternating full-width White and warm cream background bands with matching headings and subtitles to keep the visual style consistent with the rest of the URBAN PAWS site
+	-I put 3 info cards at the top for our phone number, email and Dublin location, followed by the enquiry and bookings form
+	-Built a 2 column Enquiry & studio section (.contact-main-grid) pairing the contactForm card (Full Name, Email  Address, Service interested in dropdown, your Message text area, submit Enquiry button and confirmation output)
+    -Created an interactive 3-item frequently asked questions sections (.faq-list, .faq-item, .faq-question buttons, and collapsible .faq-answer paragraphs) and linked the shared
+
+
+2.	Page Styling, Asset Path Audits & Responsive Design:
+	-I styled the page using our groups green, cream and white colors, added hover effects on the buttons, and used a screen-size rule
+	-Mobile-Friendly Layout: Made sure the layout stacks neatly into one column on a smaller screens like phones and tablets
+	-Why I chose the golden retriever puppy image(dogImage.png): I added the smiling golden retriever photo inside the studio card next to the enquiry form to give the page warmth and build trust. Pet owners booking grooming want reassurance that their pets will be treated gently seeing that image.
+
+
+3.	JavaScript, GitHub Teamwork & Browser checks
+	-I edited script.js so the enquiry form checks for empty fields, shows a confirmation message, resets after submitting, and opens or closes the FAQ answers when clicked
+	-Worked with the group on GitHub by pulling teammates updates, checking changes between versions, and pushing my own updates the shared project.	
+    -Browser testing: I tested contact.html using Live Server and checked the browser Developer Tools. This confirmed that the JavaScript ran without errors. 
+
