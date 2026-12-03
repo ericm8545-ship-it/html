@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             formMessage.style.color = 'black';
-            formMessage.textContent = `Thank you, ${name}, for your message! We will get back to you shortly.`;
+            formMessage.textContent = `Thank you, ${name}, Your booking request has been received.`;
             contactForm.reset();
         });
     } // 
